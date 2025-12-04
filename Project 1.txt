@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOCTORS</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background: #eef7ff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1{
+            text-align: center;
+            color: #003366;
+        }
+
+ 
+        .card-container{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 20px;
+            padding: 10px;
+        }
+
+     
+        .card{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+    
+        .card:hover{
+            transform: scale(1.03);
+        }
+
+        .card img{
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h2{
+            color: #004c6d;
+        }
+
+        .card p{
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+    
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>SPECIALIST DOCTORS</h1>
+
+    <div class="card-container">
+ <div class="card">
+            <img src="C:\Users\hp\OneDrive\Pictures\Screenshots\Screenshot 2025-11-18 145558.png">
+            <h2>CARDIOLOGIST</h2>
+            <p>A cardiologist is a doctor specializing in the diagnosis, treatment, and prevention of heart and blood vessel diseases.</p>
+ </div>
+
+<div class="card">
+            <img src="C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2025-11-18 153219.png">
+            <h2>PEDIATRICIAN</h2>
+            <p>Child Specialist (Pediatrician). Takes care of newborn babies, vaccinations & child health checkups.</p>
+</div>
+<div class="card">
+            <img src="C:\Users\hp\OneDrive\Pictures\Screenshots\Screenshot 2025-11-18 153355.png">
+            <h2>NEUROLOGIST / NEUROSURGEON</h2>
+            <p>A neurologist treats brain and nerve disorders without surgery, while a neurosurgeon performs surgical treatments related to the brain and spinal cord.</p>
+</div>
+</body>
+</html>
